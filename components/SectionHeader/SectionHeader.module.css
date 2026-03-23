@@ -1,0 +1,18 @@
+.wrap {
+  max-width: 760px;
+}
+
+.center {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.title {
+  margin-bottom: 0.65rem;
+}
+
+.desc {
+  color: var(--muted);
+  margin: 0;
+}
+

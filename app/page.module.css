@@ -1,0 +1,264 @@
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 0.96fr 1.04fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+.aboutMedia {
+  position: relative;
+}
+
+.aboutImage {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(200, 162, 74, 0.25);
+}
+
+.aboutCopy {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.values {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.values li {
+  position: relative;
+  padding-left: 1.25rem;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.values li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.62rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--primary);
+  box-shadow: 0 0 0 6px rgba(200, 162, 74, 0.12);
+}
+
+.quote {
+  font-style: italic;
+  font-weight: 750;
+  color: rgba(10, 10, 13, 0.92);
+}
+
+.aboutActions {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-top: 0.3rem;
+}
+
+.subtleSection {
+  background: var(--surface-soft);
+}
+
+.missionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: var(--space-4);
+}
+
+.missionCard {
+  padding: 1.2rem;
+  display: grid;
+  gap: 0.55rem;
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease),
+    box-shadow 0.3s var(--ease);
+}
+
+.missionCard:hover {
+  transform: translateY(-3px);
+  border-color: rgba(200, 162, 74, 0.42);
+  box-shadow: var(--shadow);
+}
+
+.missionTitle {
+  font-family: var(--font-cormorant, Cormorant Garamond), Georgia, serif;
+  margin: 0.15rem 0 0;
+}
+
+.missionText {
+  color: var(--muted);
+}
+
+.centerHeader {
+  margin-bottom: var(--space-4);
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: var(--space-4);
+}
+
+.servicesFooter {
+  margin-top: 1.3rem;
+  display: flex;
+  justify-content: center;
+}
+
+.countersSection {
+  background: #fff;
+  border-top: 1px solid rgba(200, 162, 74, 0.16);
+  border-bottom: 1px solid rgba(200, 162, 74, 0.16);
+}
+
+.countersGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.counterCard {
+  padding: 1.15rem 1.15rem 1.2rem;
+  display: grid;
+  align-content: start;
+  justify-items: start;
+}
+
+.counterLabel {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: var(--space-4);
+}
+
+.baCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(200, 162, 74, 0.22);
+  box-shadow: var(--shadow-soft);
+  background: #fff;
+}
+
+.baLabel {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 0.48rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(200, 162, 74, 0.9);
+  color: var(--text);
+  font-weight: 900;
+  z-index: 2;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  letter-spacing: 0.01em;
+}
+
+.baMedia {
+  position: relative;
+  aspect-ratio: 1 / 1;
+}
+
+.baImage {
+  object-fit: cover;
+  transform: scale(1.02);
+  transition: transform 0.35s var(--ease);
+}
+
+.baCard:hover .baImage {
+  transform: scale(1.06);
+}
+
+.testimonialsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: var(--space-4);
+}
+
+.finalCta {
+  background: #fff;
+  padding-bottom: var(--space-7);
+}
+
+.finalGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--space-5);
+  align-items: center;
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(200, 162, 74, 0.22);
+  box-shadow: var(--shadow-soft);
+  background: linear-gradient(
+    180deg,
+    rgba(251, 247, 238, 0.7),
+    rgba(255, 255, 255, 1)
+  );
+}
+
+.finalCopy :global(.kicker) {
+  margin-bottom: 0.8rem;
+}
+
+.finalText {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.finalActions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+@media (max-width: 1024px) {
+  .aboutGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .countersGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .testimonialsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .finalGrid {
+    grid-template-columns: 1fr;
+    padding: var(--space-5);
+  }
+}
+
+@media (max-width: 760px) {
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .galleryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonialsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .finalActions {
+    flex-direction: column;
+  }
+}
+

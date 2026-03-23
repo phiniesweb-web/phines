@@ -1,0 +1,46 @@
+.grid {
+  margin-top: var(--space-4);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.subtle {
+  background: var(--surface-soft);
+}
+
+.steps {
+  margin-top: var(--space-4);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.stepCard {
+  padding: 1.15rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.stepTitle {
+  font-weight: 950;
+  font-size: 1.08rem;
+}
+
+.stepText {
+  color: var(--muted);
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+

@@ -1,0 +1,42 @@
+.card {
+  overflow: hidden;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding: 0;
+}
+
+.media {
+  position: relative;
+  height: 232px;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 0.35s var(--ease);
+}
+
+.card:hover .image {
+  transform: scale(1.04);
+}
+
+.body {
+  padding: 1.05rem 1.05rem 1.25rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.desc {
+  margin: 0;
+  color: var(--muted);
+}
+
+.card :global(.btn) {
+  width: 100%;
+  text-align: center;
+}
+

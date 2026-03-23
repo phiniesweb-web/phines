@@ -1,0 +1,36 @@
+.wrap {
+  display: grid;
+  place-items: center;
+}
+
+.card {
+  padding: 2rem;
+  max-width: 720px;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(200, 162, 74, 0.22);
+  background: #fff;
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  gap: 0.9rem;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-size: 0.78rem;
+  color: var(--primary);
+  font-weight: 850;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+}
+
+.text {
+  color: var(--muted);
+  font-weight: 600;
+  margin: 0;
+}
+

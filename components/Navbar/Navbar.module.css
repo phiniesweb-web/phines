@@ -1,0 +1,146 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1200;
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.82);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s var(--ease), box-shadow 0.3s var(--ease),
+    background-color 0.3s var(--ease);
+}
+
+.scrolled {
+  border-bottom-color: var(--line);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.05);
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.wrap {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.brand {
+  text-decoration: none;
+  font-family: var(--font-cormorant, Cormorant Garamond), Georgia, serif;
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 1.05rem;
+}
+
+.navLink {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 10px 8px;
+  border-radius: 12px;
+  transition: background-color 0.3s var(--ease), color 0.3s var(--ease),
+    transform 0.3s var(--ease);
+  color: rgba(10, 10, 13, 0.92);
+}
+
+.navLink:hover {
+  background: rgba(200, 162, 74, 0.08);
+  transform: translateY(-1px);
+}
+
+.active {
+  background: rgba(200, 162, 74, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(200, 162, 74, 0.28);
+  color: var(--primary-dark);
+}
+
+.menuButton {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--line);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.menuIcon {
+  width: 18px;
+  height: 12px;
+  position: relative;
+  display: inline-block;
+}
+
+.menuIcon::before,
+.menuIcon::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--text);
+}
+
+.menuIcon::before {
+  top: 0;
+}
+
+.menuIcon::after {
+  bottom: 0;
+}
+
+.menuIcon {
+  background: linear-gradient(var(--text), var(--text)) center/100% 2px no-repeat;
+}
+
+.cta {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .navLinks {
+    position: absolute;
+    top: 76px;
+    right: var(--side-padding);
+    left: var(--side-padding);
+    display: grid;
+    gap: 6px;
+    padding: 12px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow-soft);
+    transform-origin: top right;
+    transform: translateY(-8px) scale(0.98);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+  }
+
+  .open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+  }
+
+  .navLink {
+    padding: 12px 12px;
+  }
+
+  .menuButton {
+    display: inline-flex;
+  }
+
+  .cta {
+    display: none;
+  }
+}
+
